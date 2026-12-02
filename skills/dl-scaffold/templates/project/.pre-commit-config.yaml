@@ -1,0 +1,8 @@
+# ruff lint + format before each commit: pre-commit install (once per clone)
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.5   # match the ruff pin in requirements.txt
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format

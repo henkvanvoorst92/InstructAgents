@@ -1,0 +1,37 @@
+# Data and outputs: never commit. Splits are the exception (they are versioned).
+data/*
+!data/splits/
+!data/splits/**
+outputs/
+# outputs may be a symlink (a file to git, not a folder)
+outputs
+multirun/
+scratch/
+
+# Context: papers stay local, the README listing them is committed
+context/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editors
+.idea/
+.vscode/
+
+# Trackers
+mlruns/
+mlartifacts/
+lightning_logs/
+wandb/
+
+# Server-specific skills: local only, never pushed (add one line per server)
+# .claude/skills/<server>/

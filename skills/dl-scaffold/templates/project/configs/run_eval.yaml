@@ -1,0 +1,12 @@
+# Entry config for `python -m src.eval run_dir=outputs/<exp>/<run> [split=val|test] [ckpt=best|last]`.
+# The run's own saved config (<run_dir>/.hydra/config.yaml) defines the model and data, not configs/.
+defaults:
+  - paths: default
+  - eval: default
+  - logger: default
+  - hydra: default
+  - _self_
+
+run_dir: ???
+split: val
+ckpt: best

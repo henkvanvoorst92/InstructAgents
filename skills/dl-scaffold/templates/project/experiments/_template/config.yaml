@@ -1,0 +1,30 @@
+# @package _global_
+# Experiment <name>: <one line: what this run tests>.
+#   experiments/<name>/run.sh   (train, then evaluate val and test; description.md: what differs)
+#
+# On top of configs/experiment/<base>.yaml. Every setting that defines the run is written out below,
+# so the run does not change when defaults change. (Not listed: paths, logger, callbacks, hydra;
+# they do not change the training.)
+exp_name: <name>
+seed: 42
+
+# ---- data ----------------------------------------------------------------------------------
+data: {}
+
+# ---- normalization / augmentation ------------------------------------------------------------
+normalization: {}
+augmentation: {}
+
+# ---- dataloaders -----------------------------------------------------------------------------
+dataloaders: {}
+
+# ---- model -----------------------------------------------------------------------------------
+models: {}
+
+# ---- losses / optimization ---------------------------------------------------------------------
+losses: {}
+train: {}
+schedulers: {}
+
+# ---- trainer ---------------------------------------------------------------------------------
+trainer: {}

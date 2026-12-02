@@ -1,0 +1,12 @@
+# Entry config for inference on new data with a trained run.
+# The run's own saved config (<run_dir>/.hydra/config.yaml) defines the model, not configs/.
+defaults:
+  - paths: default
+  - inference: default
+  - hydra: default
+  - _self_
+
+run_dir: ???
+ckpt: best
+input_dir: ???
+output_dir: ${run_dir}/inference

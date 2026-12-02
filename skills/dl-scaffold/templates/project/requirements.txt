@@ -1,0 +1,5 @@
+# Exact versions of the working conda environment (fill in when the environment is created).
+# Version ranges live in pyproject.toml; this file pins them for reproducible installs:
+#   conda create -n <env> python=3.11 pip && conda activate <env> && pip install -r requirements.txt
+# Check the CUDA build of torch against the machine's driver (nvidia-smi) before installing.
+-e .[dev,tune,preprocess]

@@ -1,0 +1,28 @@
+# Entry config for `python -m src.train`. Each group below is a folder in configs/ with a default.yaml.
+defaults:
+  - paths: default
+  - data: default
+  - normalization: default
+  - augmentation: default
+  - dataloaders: default
+  - models: default
+  - losses: default
+  - train: default
+  - schedulers: default
+  - trainer: default
+  - callbacks: default
+  - logger: default        # MLflow by default
+  - eval: default
+  - hydra: default
+  - experiment: null       # configs/experiment/<name>.yaml
+  - debug: null            # e.g. debug=default for a fast_dev_run
+  - _self_
+
+exp_name: baseline
+seed: 42
+
+hydra:
+  searchpath:
+    - file://${oc.env:PROJECT_ROOT,.}   # repo root: +experiments=<name>/config finds experiments/<name>/config.yaml
+  run:
+    dir: ${oc.env:PROJECT_ROOT,.}/outputs/${exp_name}/seed${seed}_${now:%Y-%m-%d_%H-%M-%S}
